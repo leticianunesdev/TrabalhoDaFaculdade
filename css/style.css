@@ -1,0 +1,176 @@
+/*
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: Culinária (Sabores do Mundo)
+Aluno 1: Letícia Maria - RA: 251863
+Aluno 2: Vitor Ramos - RA: 251073
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+*/
+
+:root {
+    --primaria: #d35400;
+    --secundaria: #2c3e50;
+    --claro: #f8f9fa;
+    --texto: #333;
+}
+
+body {
+    background-color: #fffaf5;
+    color: var(--texto);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: var(--primaria) !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: var(--secundaria) !important;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primaria) !important;
+}
+
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+    width: 100%;
+    filter: brightness(60%);
+}
+
+.carousel-caption {
+    bottom: 20%;
+}
+
+.carousel-caption h1, .carousel-caption h2 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.3);
+}
+
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 700;
+    color: var(--secundaria);
+}
+
+.card-personalizado {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: 0.4s;
+    background: #fff;
+    height: 100%;
+}
+
+.card-personalizado:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+}
+
+.card-personalizado .card-img-top {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+    color: var(--secundaria);
+    font-weight: 700;
+}
+
+.btn-primary {
+    background-color: var(--primaria) !important;
+    border: none !important;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background-color: #a04000 !important;
+}
+
+.btn-outline-primary {
+    color: var(--primaria) !important;
+    border-color: var(--primaria) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primaria) !important;
+    color: #fff !important;
+}
+
+.rodape {
+    background-color: var(--secundaria);
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.rodape p {
+    margin-bottom: 8px;
+    opacity: 0.7;
+}
+
+#btnTopo {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    background-color: var(--primaria);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo-pagina {
+    background-color: var(--primaria);
+    color: white;
+    padding: 100px 0;
+    margin-bottom: 40px;
+}
+
+.categorias .btn {
+    border-radius: 50px;
+    padding: 8px 25px;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 280px;
+    }
+    .card-personalizado .card-img-top {
+        height: 200px;
+    }
+}
